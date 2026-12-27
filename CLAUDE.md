@@ -1,5 +1,7 @@
 # Tally (папка `tally`) — правила для роботи в будь-якому чаті
 
+> **З 27.12.2026 код живе в `install-pixel/tally`, гілка `main`, проєкт у корені** (колишня тека `tally/`, колишня гілка `claude/tally-calculator` в `install-pixell`). Старі шляхи й гілки нижче читати з цією поправкою.
+
 - Окрема програма з набору Black Glass: калькулятор зі стрічкою дня й режимом «Палети». Гілка `claude/tally-calculator`
   (локально — окрема робоча копія `D:\Tally`). Сестри: EdgeGlyph (гілка `ccr-282b0169-7mo28f`, папка `qrcodes`), INTAKE
   (гілка `claude/pallet-calculator-app-f6pfwu`, папка `paleta`), лаунчер (гілка `ccr-22eab90a-2m7zo1`, папка `blacklaunch`).
@@ -35,7 +37,7 @@
   міграцією; схема — у `app/schemas`.
 - Без мережі: дозволу INTERNET немає.
 - Збірка — GitHub Actions (`.github/workflows/tally.yml`), тестовий APK — реліз `tally-latest`
-  (`https://github.com/install-pixel/install-pixell/releases/download/tally-latest/Tally.apk`). Підпис — справжній ключ
+  (`https://github.com/install-pixel/tally/releases/download/tally-latest/Tally.apk`). Підпис — справжній ключ
   із секретів, той самий, що в EdgeGlyph та INTAKE. Локально: `JAVA_HOME=D:\AndroStudio\jbr`,
   `ANDROID_HOME=C:\Users\asust\AppData\Local\Android\Sdk`, `gradlew testDebugUnitTest assembleDebug` — для перевірки
   на OnePlus 6 (adb `d7f50f8a`, 60 Гц, без розмиття між вікнами). Користувач тестує на OnePlus 13 зі збірки з GitHub.

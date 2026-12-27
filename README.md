@@ -3,7 +3,7 @@
 Калькулятор для складу й щодня: кожен розрахунок лягає в стрічку дня, тож проміжні числа не треба тримати в голові.
 Окремий режим «Палети» рахує, скільки палет вийде з преадвайсу.
 
-- Найновіша збірка (завжди): `https://github.com/install-pixel/install-pixell/releases/download/tally-latest/Tally.apk`
+- Найновіша збірка (завжди): `https://github.com/install-pixel/tally/releases/download/tally-latest/Tally.apk`
 
 ## 0.5.5-alpha
 

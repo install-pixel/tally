@@ -2,9 +2,7 @@ name: Tally APK
 
 on:
   push:
-    paths:
-      - 'tally/**'
-      - '.github/workflows/tally.yml'
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -17,9 +15,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: tally
 
     steps:
       - uses: actions/checkout@v4
@@ -83,9 +78,9 @@ jobs:
         with:
           name: tally-apk
           path: |
-            tally/${{ env.APK }}
-            tally/app/build/reports/lint-results-debug.html
-            tally/app/schemas/**
+            ${{ env.APK }}
+            app/build/reports/lint-results-debug.html
+            app/schemas/**
 
       - name: Remove previous test release
         env:
@@ -111,8 +106,8 @@ jobs:
             Коміт: ${{ github.sha }}
             Постійне посилання: https://github.com/${{ github.repository }}/releases/download/tally-latest/Tally.apk
           files: |
-            tally/${{ env.APK }}
-            tally/Tally.apk
+            ${{ env.APK }}
+            Tally.apk
 
       - name: Make sure the test release is published
         env:
@@ -132,6 +127,6 @@ jobs:
           prerelease: false
           make_latest: false
           body: |
-            Tally ${{ env.VERSION }} — робоча версія. Що вміє — у tally/README.md.
+            Tally ${{ env.VERSION }} — робоча версія. Що вміє — у README.md.
             Коміт: ${{ github.sha }}
-          files: tally/${{ env.APK }}
+          files: ${{ env.APK }}
